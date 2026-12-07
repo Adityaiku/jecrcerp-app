@@ -1,0 +1,6 @@
+{
+  "name": "JECRC ERP",
+  "description": "Full-screen student and faculty portal for JECRC University MasterSoft ERP with back navigation, JavaScript, and DOM storage enabled.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
